@@ -1,3 +1,23 @@
+# <p align="center"><strong>SailSnitch</strong></p>
+
+## Results so far:
+ * Native opensnitch daemon 
+ * Native Qt6 interface with custom scale
+ * Keyboard support
+ * Forced landscape 
+with two rotation modes
+ * Full touch and gestures support
+ * Icon on the app list screen
+ ## Yet to do:
+ * Pop-up notifications right now work only in the app itself
+ * Maybe more...
+ ## Photos:
+<img width="2936" height="1322" alt="IMG_20261211_011517_193" src="https://github.com/user-attachments/assets/7e9a2054-e60b-41e8-81cb-efdce4b61586" />
+<img width="2796" height="2098" alt="IMG_20261211_011502_051" src="https://github.com/user-attachments/assets/a323263a-d52c-4877-8ee0-213fb2eda0fe" />
+
+
+
+## <p align="center"><strong>Original description below:</strong></p>
 <p align="center">
   <small>Join the project community on our server!</small>
   <br/><br/>
